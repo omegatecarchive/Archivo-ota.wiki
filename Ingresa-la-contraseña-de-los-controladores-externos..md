@@ -1,4 +1,4 @@
-Quedan: 12 días.
+Quedan: 11 días.
 
 5 caracteres
 
